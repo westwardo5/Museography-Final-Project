@@ -20,7 +20,7 @@ Download and extract the ZIP file, then launch the application.
 
 ### Screenshot
 
-![Astronomical Clock Exhibit](screenshots/clock-overview.png)
+![Astronomical Clock Exhibit](Screenshots/clock-overview.png)
 
 ## Technologies Used
 
