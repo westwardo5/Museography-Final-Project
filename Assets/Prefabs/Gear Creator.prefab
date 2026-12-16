@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6499232388580010371
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 16589438407949381}
+  - component: {fileID: 5403154389215538919}
+  m_Layer: 0
+  m_Name: Gear Creator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &16589438407949381
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6499232388580010371}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.36091995, y: -0.11390066, z: -0.26033115}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5403154389215538919
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6499232388580010371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2eca76077f2ec9444afff2d6b0072b32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  gearSides: 120
+  gearInnerRadius: 0.808
+  gearInnerControlPoint: {x: 0.5713421, y: 0.57134247}
+  gearRootRadius: 1.005
+  gearRootControlPoint: {x: 0.71064186, y: 0.7106427}
+  gearRootAngleShiftMultiplier: -0.094
+  gearOuterRadius: 1.2
+  gearOuterControlPoint: {x: 0.8485279, y: 0.8485285}
+  gearOuterAngleShiftMultiplier: -0.021
+  gearTipRadius: 1.2
+  gearTipControlPoint: {x: 0.84852815, y: 0.84852815}
+  gearTipAngleShiftMultiplier: 0.5
+  gearTeethSlant: 0
+  material: {fileID: 0}
+  attachRigidbody: 0
+  friction: 0.18
+  bounciness: 0.015
